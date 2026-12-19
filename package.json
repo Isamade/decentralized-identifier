@@ -1,0 +1,46 @@
+{
+  "name": "decentralized-identifier",
+  "version": "1.0.0",
+  "description": "W3C-compliant Decentralized Identifier (DID) SDK with Ed25519 key generation, DID Document builder, content-addressed storage, and EVM Smart Contract anchoring",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "contracts",
+    "artifacts"
+  ],
+  "scripts": {
+    "compile:contracts": "hardhat compile",
+    "build": "hardhat compile && tsc -p tsconfig.build.json",
+    "test": "hardhat compile && vitest run",
+    "test:watch": "vitest",
+    "demo": "hardhat compile && tsx examples/full-lifecycle.ts",
+    "clean": "rm -rf dist artifacts cache typechain-types"
+  },
+  "keywords": [
+    "did",
+    "decentralized-identifier",
+    "w3c",
+    "ed25519",
+    "blockchain",
+    "solidity",
+    "ethereum",
+    "ssi"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@noble/ed25519": "^2.2.3",
+    "@noble/hashes": "^1.7.1",
+    "@scure/base": "^1.2.4",
+    "ethers": "^6.13.5"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@types/node": "^22.10.5",
+    "hardhat": "^2.22.18",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}
